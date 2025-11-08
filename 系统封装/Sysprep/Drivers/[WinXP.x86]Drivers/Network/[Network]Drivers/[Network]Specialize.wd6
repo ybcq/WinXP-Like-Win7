@@ -1,0 +1,11 @@
+[Install]
+Lan.nVIDIA\0416=Lan.nVIDIA\0416\NV3Inst.exe
+Lan.nVIDIA\0482=Lan.nVIDIA\0482\NV3Inst.exe
+Lan.nVIDIA\6521=Lan.nVIDIA\6521\NV3Inst.exe
+Lan.nVIDIA\6764=Lan.nVIDIA\6764\NV3Inst.exe
+Lan.nVIDIA\6781=Lan.nVIDIA\6781\NV3Inst.exe
+Lan.nVIDIA\6789=Lan.nVIDIA\6789\NV3Inst.exe
+Lan.nVIDIA\7330=Lan.nVIDIA\7330\NV3Inst.exe
+
+[AfterInstall]
+Wlan.Atheros\OEM\Dell=Wlan.Atheros\OEM\Dell\WlhtMode_x86.Exe

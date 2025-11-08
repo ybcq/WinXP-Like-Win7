@@ -1,0 +1,27 @@
+[Unattended]
+DriverSigningPolicy=Ignore
+NonDriverSigningPolicy=Ignore
+OemSkipEula=Yes
+OemPreinstall=Yes
+UpdateInstalledDrivers=Yes
+[GuiUnattended]
+AdminPassword=*
+EncryptedAdminPassword=NO
+OEMSkipRegional=1
+OEMDuplicatorstring=Sky123.Org
+TimeZone=210
+OemSkipWelcome=1
+[UserData]
+ComputerName=*
+ProductKey=HCQ9D-TVCWX-X9QRG-J4B2Y-GR2TT
+FullName=Sky123.Org
+OrgName=Sky123.Org
+[RegionalSettings]
+LanguageGroup=10
+[Identification]
+JoinWorkgroup=WORKGROUP
+[Networking]
+InstallDefaultComponents=Yes
+[GuiRunOnce]
+Command0="%WinDir%\System32\Deploy.exe -FirstLogon"
+[sysprepcleanup]
